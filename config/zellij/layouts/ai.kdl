@@ -1,0 +1,18 @@
+// AI coding layout: `zellij -l ai` from the project root.
+// Pane names `editor` and `claude` are what `ai-bridge` looks for.
+layout {
+    pane split_direction="vertical" {
+        pane command="helix" name="editor" size="60%" focus=true {
+            args "."
+        }
+        pane split_direction="horizontal" size="40%" {
+            pane command="claude" name="claude" size="70%"
+            pane command="bacon" name="clippy" size="30%" {
+                args "clippy"
+            }
+        }
+    }
+    pane size=1 borderless=true {
+        plugin location="compact-bar"
+    }
+}

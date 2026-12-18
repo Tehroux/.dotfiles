@@ -1,6 +1,7 @@
 [general]
 import = [
-  "~/.config/alacritty/themes/themes/gruvbox_material.toml"
+  # Same colours as Rio (theme "alucard-classic")
+  "~/.config/alacritty/themes/alucard-classic.toml"
 ]
 
 [window]
@@ -8,4 +9,12 @@ dimensions = { columns = 80, lines = 25 }
 opacity = 0.9
 
 [font]
-normal = {family = "FiraCode Nerd Font", style="Regular"}
+# Same font as Rio's built-in one (package: ttf-cascadia-code)
+normal = {family = "Cascadia Code NF", style="Regular"}
+# Alacritty sizes are in points, Rio's in pixels: 12 pt = Rio's size 16
+size = 12.0
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

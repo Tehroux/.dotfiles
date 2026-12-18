@@ -1,0 +1,43 @@
+# Alucard Classic for Rio, aligned with the official Dracula colour spec
+# (https://draculatheme.com/spec), the same palette as the Helix and Zellij
+# Alucard themes. Based on Dracula's official Rio port (alucard.toml from
+# github.com/dracula/rio-terminal @ 18ff299, kept unchanged next to this file).
+# Only the values that disagree with the spec were changed:
+#   background, black   #f3f3f3 -> #fffbeb   (spec Background / AnsiBlack)
+#   light-black         #928eb6 -> #6c664b   (spec AnsiBrightBlack)
+#   selection-*         added               (spec Selection #cfcfde; Rio's
+#                                             default would be cyan #44c9f0)
+[colors]
+background       = '#fffbeb'
+black            = '#fffbeb'
+blue             = '#644ac9'
+cursor           = '#282a36'
+cyan             = '#036a96'
+foreground       = '#1f1f1f'
+green            = '#14710a'
+magenta          = '#a3144d'
+red              = '#cb3a2a'
+tabs             = '#928eb6'
+tabs-active      = '#644ac9'
+white            = '#1f1f1f'
+yellow           = '#846e15'
+selection-background = '#cfcfde'
+selection-foreground = '#1f1f1f'
+dim-black        = '#e6e3d7'
+dim-blue         = '#523ba3'
+dim-cyan         = '#025479'
+dim-foreground   = '#181818'
+dim-green        = '#0f5a08'
+dim-magenta      = '#82103e'
+dim-red          = '#a12e20'
+dim-white        = '#181818'
+dim-yellow       = '#6b5811'
+light-black      = '#6c664b'
+light-blue       = '#7862d0'
+light-cyan       = '#047fb4'
+light-foreground = '#1d1d1d'
+light-green      = '#198d0c'
+light-magenta    = '#bf185a'
+light-red        = '#d74c3d'
+light-white      = '#2c2b31'
+light-yellow     = '#9e841a'

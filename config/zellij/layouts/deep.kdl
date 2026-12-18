@@ -1,0 +1,17 @@
+// Deep-dive layout, opened by `deep open` with cwd = the subject folder.
+layout {
+    pane split_direction="vertical" {
+        pane command="helix" size="65%" focus=true {
+            args "index.md"
+        }
+        pane split_direction="horizontal" size="35%" {
+            pane command="deep" name="question map" {
+                args "tree" "--watch"
+            }
+            pane name="shell" size="35%"
+        }
+    }
+    pane size=1 borderless=true {
+        plugin location="compact-bar"
+    }
+}

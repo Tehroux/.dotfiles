@@ -1,0 +1,159 @@
+// Alucard (Dracula's official light theme) for Zellij 0.46+
+// Colours from https://draculatheme.com/spec (Alucard Classic); structure
+// mirrors Zellij's built-in dracula.kdl. Ribbon accents are Alucard colours
+// tinted toward the background just enough to pass Zellij's contrast checks.
+themes {
+    alucard {
+        text_unselected {
+            base 31 31 31
+            background 236 233 223
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        text_selected {
+            base 31 31 31
+            background 207 207 222
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        ribbon_selected {
+            base 255 251 235
+            background 20 113 10
+            emphasis_0 232 166 150
+            emphasis_1 238 218 194
+            emphasis_2 241 216 211
+            emphasis_3 188 175 220
+        }
+        ribbon_unselected {
+            base 255 251 235
+            background 85 81 62
+            emphasis_0 237 183 167
+            emphasis_1 236 233 223
+            emphasis_2 202 191 223
+            emphasis_3 228 184 189
+        }
+        ribbon_hover {
+            base 255 251 235
+            background 73 70 55
+            emphasis_0 231 162 146
+            emphasis_1 236 233 223
+            emphasis_2 187 173 220
+            emphasis_3 221 166 177
+        }
+        table_title {
+            base 20 113 10
+            background 236 233 223
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        table_cell_selected {
+            base 31 31 31
+            background 207 207 222
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        table_cell_unselected {
+            base 31 31 31
+            background 236 233 223
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        list_selected {
+            base 31 31 31
+            background 207 207 222
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        list_unselected {
+            base 31 31 31
+            background 236 233 223
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 20 113 10
+            emphasis_3 163 20 77
+        }
+        frame_unselected {
+            base 108 102 75
+            background 0
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 163 20 77
+            emphasis_3 163 20 77
+        }
+        frame_selected {
+            base 20 113 10
+            background 0
+            emphasis_0 163 77 20
+            emphasis_1 3 106 150
+            emphasis_2 163 20 77
+            emphasis_3 163 20 77
+        }
+        frame_highlight {
+            base 163 77 20
+            background 0
+            emphasis_0 163 20 77
+            emphasis_1 163 77 20
+            emphasis_2 163 77 20
+            emphasis_3 163 77 20
+        }
+        exit_code_success {
+            base 20 113 10
+            background 0
+            emphasis_0 3 106 150
+            emphasis_1 255 251 235
+            emphasis_2 163 20 77
+            emphasis_3 108 102 75
+        }
+        exit_code_error {
+            base 203 58 42
+            background 0
+            emphasis_0 132 110 21
+            emphasis_1 163 77 20
+            emphasis_2 163 20 77
+            emphasis_3 3 106 150
+        }
+        multiplayer_user_colors {
+            player_1 163 20 77
+            player_2 108 102 75
+            player_3 20 113 10
+            player_4 132 110 21
+            player_5 3 106 150
+            player_6 163 77 20
+            player_7 203 58 42
+            player_8 120 98 208
+            player_9 25 141 12
+            player_10 191 24 90
+        }
+        // Only used by the Zellij terminal app; inside Rio, Rio's own colours apply.
+        terminal_colors {
+            black 255 251 235
+            red 203 58 42
+            green 20 113 10
+            yellow 132 110 21
+            blue 100 74 201
+            magenta 163 20 77
+            cyan 3 106 150
+            white 31 31 31
+            bright_black 108 102 75
+            bright_red 215 76 61
+            bright_green 25 141 12
+            bright_yellow 158 132 26
+            bright_blue 120 98 208
+            bright_magenta 191 24 90
+            bright_cyan 4 127 180
+            bright_white 44 43 49
+        }
+    }
+}

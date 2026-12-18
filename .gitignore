@@ -1,0 +1,19 @@
+# Shell history
+config/nushell/history.txt
+
+# Backup files
+*.bak*
+
+# Rio: logs, downloaded Dracula repo, keep only the Alucard themes
+config/rio/log/
+config/rio/rio-terminal/
+config/rio/themes/*
+!config/rio/themes/alucard.toml
+!config/rio/themes/alucard-classic.toml
+
+# Helix: keep only the Alucard theme (the rest are copies of built-ins)
+config/helix/themes/*
+!config/helix/themes/alucard.toml
+
+# OpenCode: private, machine-specific service registration
+config/opencode/service.json

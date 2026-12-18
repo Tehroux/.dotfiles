@@ -1,0 +1,48 @@
+# See the full configuration reference: https://rioterm.com/docs/config
+
+# "alucard-classic" = Dracula's official Rio port, aligned to the Alucard spec
+# (cream background, like Helix and Zellij). Original port: theme = "alucard"
+theme = "alucard-classic"
+
+[fonts]
+size = 16
+# Trying Rio's built-in Cascadia Code: with no family set, Rio uses it.
+# To go back to Fira Code, uncomment this line and comment out `features`
+# (ss01 means something different in Fira Code).
+# family = "FiraCode Nerd Font"
+# ss01 = Cascadia's cursive italics. Font features may need a Rio restart.
+features = ["ss01"]
+# "BT" = local copy in ~/.local/share/fonts/AtkynsonMonoBT with U+0060 (backtick)
+# mapped to the font's own grave glyph. The upstream font has no backtick, and
+# Rio 0.5.32 ignored symbol-map for it. Original: "AtkynsonMono Nerd Font Mono".
+# family = "AtkynsonMono Nerd Font Mono BT"
+
+# symbol-map = [
+#   # Greek + Cyrillic (Atkinson only has a handful of Greek letters)
+#   { start = "0370", end = "04FF", font-family = "FiraCode Nerd Font Mono" },
+#   # Arrows ← → ↑ ↓ ⇒
+#   { start = "2190", end = "21FF", font-family = "DejaVu Sans Mono" },
+#   # Geometric shapes ● ○ ▶ ◀ ■
+#   { start = "25A0", end = "25FF", font-family = "FiraCode Nerd Font Mono" },
+#   # Misc symbols + dingbats ★ ⚙ ✓ ✗ ✔ ✘
+#   { start = "2600", end = "27BF", font-family = "DejaVu Sans Mono" },
+# ]
+
+# Fira Code "Retina" (weight 450) is a touch heavier than Regular (400).
+# Dark-on-light text looks thinner, so this compensates on the Alucard theme.
+# Rio's built-in Cascadia ignores this (it always uses its regular weight).
+[fonts.regular]
+weight = 450
+
+# Same weight for italics: Fira Code has no italic face, Rio slants this one.
+[fonts.italic]
+weight = 450
+
+[developer]
+log-level = "WARN"
+enable-log-file = true
+
+[window]
+#opacity = 0.9
+blur = true
+

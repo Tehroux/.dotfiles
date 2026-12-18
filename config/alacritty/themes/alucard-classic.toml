@@ -1,0 +1,72 @@
+# Alucard Classic for Alacritty: the same colours as Rio's "alucard-classic"
+# theme (Dracula's official Rio port, aligned with https://draculatheme.com/spec).
+# Laid out like Dracula's official Alacritty theme (github.com/dracula/alacritty),
+# with each Dracula colour swapped for its Alucard counterpart.
+
+[colors.primary]
+background = "#fffbeb"
+foreground = "#1f1f1f"
+dim_foreground = "#181818"
+bright_foreground = "#1d1d1d"
+
+[colors.cursor]
+text = "#fffbeb"
+cursor = "#282a36"
+
+[colors.vi_mode_cursor]
+text = "CellBackground"
+cursor = "CellForeground"
+
+[colors.selection]
+text = "#1f1f1f"
+background = "#cfcfde"
+
+[colors.normal]
+black = "#fffbeb"
+red = "#cb3a2a"
+green = "#14710a"
+yellow = "#846e15"
+blue = "#644ac9"
+magenta = "#a3144d"
+cyan = "#036a96"
+white = "#1f1f1f"
+
+[colors.bright]
+black = "#6c664b"
+red = "#d74c3d"
+green = "#198d0c"
+yellow = "#9e841a"
+blue = "#7862d0"
+magenta = "#bf185a"
+cyan = "#047fb4"
+white = "#2c2b31"
+
+[colors.dim]
+black = "#e6e3d7"
+red = "#a12e20"
+green = "#0f5a08"
+yellow = "#6b5811"
+blue = "#523ba3"
+magenta = "#82103e"
+cyan = "#025479"
+white = "#181818"
+
+[colors.search.matches]
+foreground = "#fffbeb"
+background = "#14710a"
+
+[colors.search.focused_match]
+foreground = "#fffbeb"
+background = "#a34d14"
+
+[colors.footer_bar]
+background = "#fffbeb"
+foreground = "#1f1f1f"
+
+[colors.hints.start]
+foreground = "#fffbeb"
+background = "#846e15"
+
+[colors.hints.end]
+foreground = "#846e15"
+background = "#fffbeb"
