@@ -9,7 +9,7 @@ dimensions = { columns = 80, lines = 25 }
 opacity = 0.9
 
 [font]
-# Same font as Rio's built-in one (package: ttf-cascadia-code)
+# Same font as Rio's built-in one (in ~/.dotfiles/fonts, found via fontconfig)
 normal = {family = "Cascadia Code NF", style="Regular"}
 # Alacritty sizes are in points, Rio's in pixels: 12 pt = Rio's size 16
 size = 12.0
